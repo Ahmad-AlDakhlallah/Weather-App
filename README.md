@@ -20,6 +20,10 @@ A simple and responsive weather application built with **React** and **TypeScrip
 - Weather API
 - Fetch API
 
+## Live Demo
+
+[View Weather App](https://weather-app-xg7d.onrender.com)
+
 ## Project Purpose
 
 This project was built as a learning experience to practice working with external APIs, fetching data, handling API responses, and managing data in React using TypeScript.
